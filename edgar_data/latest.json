@@ -1,5 +1,5 @@
 {
- "_about": "SEC EDGAR companyfacts pulled 2026-11-09. USD billions. Financial-statement fields only; market fields merged later from Robinhood.",
+ "_about": "SEC EDGAR companyfacts pulled 2026-11-16. USD billions. Financial-statement fields only; market fields merged later from Robinhood.",
  "SPG": {
   "name": "SIMON PROPERTY GROUP,\u00a0INC.",
   "cik": "0001063761",
@@ -1234,86 +1234,86 @@
   ]
  },
  "TEL": {
-  "name": "TE CONNECTIVITY\u00a0PLC",
+  "name": "TE CONNECTIVITY PLC",
   "cik": "0001385157",
-  "edgar_k_end": "2025-09-26",
+  "edgar_k_end": "2026-09-25",
   "edgar_q_end": "2026-06-26",
-  "ytd_label": "YTD to 2026-06-26",
+  "ytd_label": "FY to 2026-09-25",
   "flows": {
    "op_income": {
-    "fy": 3.211,
-    "ytd": 2.898,
-    "ytd_prior": 2.295
+    "fy": 3.991,
+    "ytd": null,
+    "ytd_prior": null
    },
    "interest_expense": {
-    "fy": 0.077,
-    "ytd": 0.093,
-    "ytd_prior": 0.048
+    "fy": 0.124,
+    "ytd": null,
+    "ytd_prior": null
    },
    "ocf": {
-    "fy": 4.139,
-    "ytd": 2.997,
-    "ytd_prior": 2.718
+    "fy": 4.525,
+    "ytd": null,
+    "ytd_prior": null
    },
    "capex": {
-    "fy": 0.936,
-    "ytd": 0.832,
-    "ytd_prior": 0.665
+    "fy": 1.122,
+    "ytd": null,
+    "ytd_prior": null
    },
    "pretax": {
-    "fy": 3.204,
-    "ytd": 2.874,
-    "ytd_prior": 2.307
+    "fy": 3.95,
+    "ytd": null,
+    "ytd_prior": null
    },
    "tax": {
-    "fy": 1.361,
-    "ytd": 0.52,
-    "ytd_prior": 1.128
+    "fy": 0.695,
+    "ytd": null,
+    "ytd_prior": null
    }
   },
   "balance": {
-   "current_assets": 8.743,
-   "current_liabilities": 4.66,
-   "total_assets": 26.07,
-   "total_liabilities": 12.677,
-   "retained_earnings": 14.5,
-   "equity_total": 13.246,
-   "cash": 1.239
+   "current_assets": 9.283,
+   "current_liabilities": 5.364,
+   "total_assets": 26.672,
+   "total_liabilities": 12.949,
+   "retained_earnings": 15.244,
+   "equity_total": 13.573,
+   "cash": 1.697
   },
   "debt_facts": {
-   "LongTermDebtNoncurrent": 5.53,
-   "DebtCurrent": 0.102
+   "LongTermDebtNoncurrent": 5.137,
+   "DebtCurrent": 0.502
   },
   "debt_facts_annual": {
-   "LongTermDebtNoncurrent": 4.842
+   "LongTermDebtNoncurrent": 5.137
   },
   "revenue": [
+   19.885,
    17.262,
    15.845,
    16.034,
-   16.281,
-   14.923
+   16.281
   ],
   "revenue_years": [
+   "2026-09-25",
    "2025-09-26",
    "2024-09-27",
    "2023-09-29",
-   "2022-09-30",
-   "2021-09-24"
+   "2022-09-30"
   ],
   "net_income": [
+   3.253,
    1.842,
    3.193,
    1.91,
-   2.428,
-   2.261
+   2.428
   ],
   "net_income_years": [
+   "2026-09-25",
    "2025-09-26",
    "2024-09-27",
    "2023-09-29",
-   "2022-09-30",
-   "2021-09-24"
+   "2022-09-30"
   ],
   "notes": [
    "source: SEC EDGAR companyfacts",
@@ -4677,53 +4677,52 @@
   "name": "VENTURE GLOBAL, INC.",
   "cik": "0002007855",
   "edgar_k_end": "2025-12-31",
-  "edgar_q_end": "2026-06-30",
-  "ytd_label": "YTD to 2026-06-30",
+  "edgar_q_end": "2026-09-30",
+  "ytd_label": "YTD to 2026-09-30",
   "flows": {
    "op_income": {
     "fy": 5.156,
-    "ytd": 3.339,
-    "ytd_prior": 2.118
+    "ytd": 5.634,
+    "ytd_prior": 3.438
    },
    "interest_expense": {
     "fy": 1.454,
-    "ytd": 0.933,
-    "ytd_prior": 0.586
+    "ytd": 1.419,
+    "ytd_prior": 1.007
    },
    "ocf": {
     "fy": 6.566,
-    "ytd": 2.835,
-    "ytd_prior": 2.572
+    "ytd": 4.743,
+    "ytd_prior": 4.455
    },
    "capex": {
     "fy": 13.365,
-    "ytd": 6.9,
-    "ytd_prior": 6.446
+    "ytd": 10.742,
+    "ytd_prior": 9.74
    },
    "pretax": {
     "fy": 3.363,
-    "ytd": 2.489,
-    "ytd_prior": 1.259
+    "ytd": 5.677,
+    "ytd_prior": 1.896
    },
    "tax": {
     "fy": 0.63,
-    "ytd": 0.447,
-    "ytd_prior": 0.267
+    "ytd": 1.007,
+    "ytd_prior": 0.354
    }
   },
   "balance": {
-   "current_assets": 4.529,
-   "current_liabilities": 3.821,
-   "total_assets": 61.515,
-   "total_liabilities": 49.436,
-   "retained_earnings": 6.466,
-   "equity_total": 12.079,
-   "cash": 3.12
+   "current_assets": 5.223,
+   "current_liabilities": 5.777,
+   "total_assets": 68.108,
+   "total_liabilities": 53.615,
+   "retained_earnings": 8.911,
+   "equity_total": 14.493,
+   "cash": 3.42
   },
   "debt_facts": {
-   "LongTermDebt": 41.814,
-   "LongTermDebtNoncurrent": 41.527,
-   "LongTermDebtCurrent": 0.287
+   "LongTermDebtNoncurrent": 42.918,
+   "DebtCurrent": 1.694
   },
   "debt_facts_annual": {
    "LongTermDebtNoncurrent": 33.393
