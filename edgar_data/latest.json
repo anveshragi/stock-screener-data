@@ -1,5 +1,5 @@
 {
- "_about": "SEC EDGAR companyfacts pulled 2026-11-16. USD billions. Financial-statement fields only; market fields merged later from Robinhood.",
+ "_about": "SEC EDGAR companyfacts pulled 2026-11-23. USD billions. Financial-statement fields only; market fields merged later from Robinhood.",
  "SPG": {
   "name": "SIMON PROPERTY GROUP,\u00a0INC.",
   "cik": "0001063761",
@@ -437,7 +437,7 @@
   ]
  },
  "IBM": {
-  "name": "INTERNATIONAL BUSINESS MACHINES CORPORATION",
+  "name": "INTERNATIONAL BUSINESS MACHINES CORP",
   "cik": "0000051143",
   "edgar_k_end": "2025-12-31",
   "edgar_q_end": "2026-09-30",
@@ -702,82 +702,82 @@
  "PTC": {
   "name": "PTC Inc.",
   "cik": "0000857005",
-  "edgar_k_end": "2025-09-30",
+  "edgar_k_end": "2026-09-30",
   "edgar_q_end": "2026-06-30",
-  "ytd_label": "YTD to 2026-06-30",
+  "ytd_label": "FY to 2026-09-30",
   "flows": {
    "op_income": {
-    "fy": 0.982385,
-    "ytd": 0.683439,
-    "ytd_prior": 0.548816
+    "fy": 0.896062,
+    "ytd": null,
+    "ytd_prior": null
    },
    "interest_expense": {
-    "fy": 0.077019,
-    "ytd": 0.048359,
-    "ytd_prior": 0.060058
+    "fy": 0.070005,
+    "ytd": null,
+    "ytd_prior": null
    },
    "ocf": {
-    "fy": 0.867696,
-    "ytd": 0.851291,
-    "ytd_prior": 0.763666
+    "fy": 0.898609,
+    "ytd": null,
+    "ytd_prior": null
    },
    "capex": {
-    "fy": 0.011008,
-    "ytd": 0.016291,
-    "ytd_prior": 0.007462
+    "fy": 0.025948,
+    "ytd": null,
+    "ytd_prior": null
    },
    "pretax": {
-    "fy": 0.920177,
-    "ytd": 1.102214,
-    "ytd_prior": 0.492079
+    "fy": 1.297243,
+    "ytd": null,
+    "ytd_prior": null
    },
    "tax": {
-    "fy": 0.18618,
-    "ytd": 0.226193,
-    "ytd_prior": 0.105875
+    "fy": 0.263959,
+    "ytd": null,
+    "ytd_prior": null
    }
   },
   "balance": {
-   "current_assets": 1.371866,
-   "current_liabilities": 1.338109,
-   "total_assets": 6.513577,
-   "total_liabilities": 3.043834,
-   "retained_earnings": 2.959628,
-   "equity_total": 3.469743,
-   "cash": 0.351454
+   "current_assets": 1.643642,
+   "current_liabilities": 1.405597,
+   "total_assets": 6.712556,
+   "total_liabilities": 3.300374,
+   "retained_earnings": 3.116891,
+   "equity_total": 3.412182,
+   "cash": 0.232852
   },
   "debt_facts": {
-   "LongTermDebt": 1.398241,
-   "LongTermDebtCurrent": 0.025074
+   "LongTermDebt": 1.584763,
+   "LongTermDebtCurrent": 0.025
   },
   "debt_facts_annual": {},
   "revenue": [
+   2.733431,
    2.739226,
    2.298472,
    2.097053,
-   1.933347,
-   1.807159
+   1.933347
   ],
   "revenue_years": [
+   "2026-09-30",
    "2025-09-30",
    "2024-09-30",
    "2023-09-30",
-   "2022-09-30",
-   "2021-09-30"
+   "2022-09-30"
   ],
   "net_income": [
+   1.033284,
    0.733997,
    0.376333,
    0.24554,
-   0.313081,
-   0.476923
+   0.313081
   ],
   "net_income_years": [
+   "2026-09-30",
    "2025-09-30",
    "2024-09-30",
    "2023-09-30",
-   "2022-09-30",
-   "2021-09-30"
+   "2022-09-30"
   ],
   "notes": [
    "source: SEC EDGAR companyfacts",
