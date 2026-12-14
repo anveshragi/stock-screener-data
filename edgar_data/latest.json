@@ -1,5 +1,5 @@
 {
- "_about": "SEC EDGAR companyfacts pulled 2026-12-07. USD billions. Financial-statement fields only; market fields merged later from Robinhood.",
+ "_about": "SEC EDGAR companyfacts pulled 2026-12-14. USD billions. Financial-statement fields only; market fields merged later from Robinhood.",
  "SPG": {
   "name": "SIMON PROPERTY GROUP,\u00a0INC.",
   "cik": "0001063761",
@@ -3336,13 +3336,13 @@
   "name": "lululemon athletica inc.",
   "cik": "0001397187",
   "edgar_k_end": "2026-02-01",
-  "edgar_q_end": "2026-08-02",
-  "ytd_label": "YTD to 2026-08-02",
+  "edgar_q_end": "2026-11-01",
+  "ytd_label": "YTD to 2026-11-01",
   "flows": {
    "op_income": {
     "fy": 2.210615,
-    "ytd": 0.730599,
-    "ytd_prior": 0.962439
+    "ytd": 0.996782,
+    "ytd_prior": 1.398325
    },
    "interest_expense": {
     "fy": 0.001028,
@@ -3351,33 +3351,33 @@
    },
    "ocf": {
     "fy": 1.602477,
-    "ytd": 0.589278,
-    "ytd_prior": 0.209722
+    "ytd": 0.77548,
+    "ytd_prior": 0.459606
    },
    "capex": {
     "fy": 0.680802,
-    "ytd": 0.277056,
-    "ytd_prior": 0.330161
+    "ytd": 0.429738,
+    "ytd_prior": 0.497602
    },
    "pretax": {
     "fy": 2.238967,
-    "ytd": 0.753428,
-    "ytd_prior": 0.983962
+    "ytd": 1.028455,
+    "ytd_prior": 1.425702
    },
    "tax": {
     "fy": 0.659784,
-    "ytd": 0.229157,
-    "ytd_prior": 0.298485
+    "ytd": 0.312734,
+    "ytd_prior": 0.43339
    }
   },
   "balance": {
-   "current_assets": 3.945587,
-   "current_liabilities": 1.801651,
-   "total_assets": 8.484578,
-   "total_liabilities": 3.693404,
-   "retained_earnings": 4.364017,
-   "equity_total": 4.791174,
-   "cash": 1.389737
+   "current_assets": 4.114425,
+   "current_liabilities": 1.970696,
+   "total_assets": 8.68493,
+   "total_liabilities": 3.969389,
+   "retained_earnings": 4.279011,
+   "equity_total": 4.715541,
+   "cash": 1.159872
   },
   "debt_facts": {
    "ShortTermBorrowings": 0.0

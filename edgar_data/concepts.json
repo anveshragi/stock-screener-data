@@ -46059,18 +46059,18 @@
 },
 "LULU": {
 "AccountsPayableCurrent": [
-"2026-08-02",
+"2026-11-01",
 "",
-0.3467,
+0.3356,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "AccruedIncomeTaxesCurrent": [
-"2026-08-02",
+"2026-11-01",
 "",
-0.0674,
+0.1061,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "AccruedIncomeTaxesNoncurrent": [
 "2025-02-02",
@@ -46080,60 +46080,60 @@
 "2025-03-27"
 ],
 "AccruedLiabilitiesCurrent": [
-"2026-08-02",
+"2026-11-01",
 "",
-0.5849,
+0.7157,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "AccruedMarketingCostsCurrent": [
-"2026-08-02",
+"2026-11-01",
 "",
-0.0279,
+0.0351,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "AccruedRentCurrent": [
-"2026-08-02",
+"2026-11-01",
 "",
-0.0173,
+0.0232,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "AccumulatedDepreciationDepletionAndAmortizationPropertyPlantAndEquipment": [
-"2026-08-02",
+"2026-11-01",
 "",
-2.0225,
+2.1019,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "AccumulatedOtherComprehensiveIncomeLossNetOfTax": [
-"2026-08-02",
+"2026-11-01",
 "",
--0.2684,
+-0.2753,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "AdditionalPaidInCapitalCommonStock": [
-"2026-08-02",
+"2026-11-01",
 "",
-0.6951,
+0.7113,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "AdjustmentsRelatedToTaxWithholdingForShareBasedCompensation": [
-"2026-08-02",
+"2026-11-01",
 "2026-02-02",
-0.0124,
+0.0127,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "AdjustmentsToAdditionalPaidInCapitalSharebasedCompensationRequisiteServicePeriodRecognitionValue": [
-"2026-08-02",
+"2026-11-01",
 "2026-02-02",
-0.0503,
+0.0733,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "AdvertisingExpense": [
 "2026-02-01",
@@ -46143,32 +46143,32 @@
 "2026-03-17"
 ],
 "AllocatedShareBasedCompensationExpense": [
-"2026-08-02",
+"2026-11-01",
 "2026-02-02",
-0.0497,
+0.0727,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "AmortizationOfIntangibleAssets": [
-"2026-08-02",
+"2026-11-01",
 "2026-02-02",
-0.0038,
+0.0056,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "Assets": [
-"2026-08-02",
+"2026-11-01",
 "",
-8.4846,
+8.6849,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "AssetsCurrent": [
-"2026-08-02",
+"2026-11-01",
 "",
-3.9456,
+4.1144,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "BuildingsAndImprovementsGross": [
 "2026-08-02",
@@ -46213,39 +46213,39 @@
 "2026-03-17"
 ],
 "CapitalizedContractCostNetNoncurrent": [
-"2026-08-02",
+"2026-11-01",
 "",
-0.2166,
+0.219,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents": [
-"2026-08-02",
+"2026-11-01",
 "",
-1.3897,
+1.1599,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalentsPeriodIncreaseDecreaseIncludingExchangeRateEffect": [
-"2026-08-02",
+"2026-11-01",
 "2026-02-02",
--0.4175,
+-0.6473,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "CommonStockValue": [
-"2026-08-02",
+"2026-11-01",
 "",
 0.0005,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "ComprehensiveIncomeNetOfTax": [
-"2026-08-02",
+"2026-11-01",
 "2026-02-02",
-0.4865,
+0.6711,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "ConstructionInProgressGross": [
 "2026-08-02",
@@ -46255,11 +46255,11 @@
 "2026-09-03"
 ],
 "ContractWithCustomerRefundLiabilityCurrent": [
-"2026-08-02",
+"2026-11-01",
 "",
-0.052,
+0.0692,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "ContractualObligation": [
 "2024-01-28",
@@ -46311,11 +46311,11 @@
 "2024-03-21"
 ],
 "CostOfGoodsAndServicesSold": [
-"2026-08-02",
+"2026-11-01",
 "2026-02-02",
-2.0865,
+3.0917,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "CurrentFederalTaxExpenseBenefit": [
 "2026-02-01",
@@ -46346,11 +46346,11 @@
 "2026-03-17"
 ],
 "DeferredCompensationLiabilityCurrent": [
-"2026-08-02",
+"2026-11-01",
 "",
-0.1227,
+0.1662,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "DeferredFederalIncomeTaxExpenseBenefit": [
 "2026-02-01",
@@ -46367,11 +46367,11 @@
 "2026-03-17"
 ],
 "DeferredIncomeTaxAssetsNet": [
-"2026-08-02",
+"2026-11-01",
 "",
-0.0245,
+0.025,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "DeferredIncomeTaxExpenseBenefit": [
 "2026-02-01",
@@ -46388,11 +46388,11 @@
 "2026-03-17"
 ],
 "DeferredIncomeTaxLiabilitiesNet": [
-"2026-08-02",
+"2026-11-01",
 "",
-0.057,
+0.0973,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "DeferredStateAndLocalIncomeTaxExpenseBenefit": [
 "2026-02-01",
@@ -46507,11 +46507,11 @@
 "2026-03-17"
 ],
 "DefinedContributionPlanCostRecognized": [
-"2026-08-02",
+"2026-11-01",
 "2026-02-02",
-0.013,
+0.0192,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "Depreciation": [
 "2026-02-01",
@@ -46521,25 +46521,25 @@
 "2026-03-17"
 ],
 "DepreciationDepletionAndAmortization": [
-"2026-08-02",
+"2026-11-01",
 "2026-02-02",
-0.2777,
+0.4232,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "DerivativeAssets": [
-"2026-08-02",
+"2026-11-01",
 "",
-0.0063,
+0.0089,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "DerivativeAssetsCurrent": [
-"2026-08-02",
+"2026-11-01",
 "",
-0.0063,
+0.0089,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "DerivativeFairValueOfDerivativeAsset": [
 "2024-10-27",
@@ -46556,11 +46556,11 @@
 "2024-12-05"
 ],
 "DerivativeLiabilities": [
-"2026-08-02",
+"2026-11-01",
 "",
-0.0084,
+0.0115,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "DiscontinuedOperationTaxEffectOfDiscontinuedOperation": [
 "2025-02-02",
@@ -46570,18 +46570,18 @@
 "2025-03-27"
 ],
 "EffectOfExchangeRateOnCashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents": [
-"2026-08-02",
+"2026-11-01",
 "2026-02-02",
--0.0127,
+-0.0128,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "EmployeeServiceShareBasedCompensationNonvestedAwardsTotalCompensationCostNotYetRecognized": [
-"2026-08-02",
+"2026-11-01",
 "",
-0.1733,
+0.1577,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "FiniteLivedIntangibleAssetsAccumulatedAmortization": [
 "2026-02-01",
@@ -46612,11 +46612,11 @@
 "2026-03-17"
 ],
 "FiniteLivedIntangibleAssetsNet": [
-"2026-08-02",
+"2026-11-01",
 "",
-0.0025,
+0.0006,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "ForeignCurrencyContractAssetFairValueDisclosure": [
 "2026-02-01",
@@ -46626,11 +46626,11 @@
 "2026-03-17"
 ],
 "ForeignCurrencyContractsLiabilityFairValueDisclosure": [
-"2026-08-02",
+"2026-11-01",
 "",
-0.0084,
+0.0115,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "FurnitureAndFixturesGross": [
 "2026-08-02",
@@ -46647,18 +46647,18 @@
 "2025-03-27"
 ],
 "GainLossOnSaleOfDerivatives": [
-"2026-08-02",
+"2026-11-01",
 "2026-02-02",
-0.0083,
+0.0233,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "Goodwill": [
-"2026-08-02",
+"2026-11-01",
 "",
-0.1858,
+0.1734,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "GoodwillAcquiredDuringPeriod": [
 "2026-02-01",
@@ -46675,11 +46675,11 @@
 "2026-03-17"
 ],
 "GrossProfit": [
-"2026-08-02",
+"2026-11-01",
 "2026-02-02",
-2.8007,
+4.1389,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "IncomeLossFromContinuingOperationsBeforeIncomeTaxesDomestic": [
 "2026-02-01",
@@ -46689,11 +46689,11 @@
 "2026-03-17"
 ],
 "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest": [
-"2026-08-02",
+"2026-11-01",
 "2026-02-02",
-0.7534,
+1.0285,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "IncomeLossFromContinuingOperationsBeforeIncomeTaxesForeign": [
 "2026-02-01",
@@ -46703,11 +46703,11 @@
 "2026-03-17"
 ],
 "IncomeTaxExpenseBenefit": [
-"2026-08-02",
+"2026-11-01",
 "2026-02-02",
-0.2292,
+0.3127,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "IncomeTaxPaidFederalAfterRefundReceived": [
 "2026-02-01",
@@ -46773,46 +46773,46 @@
 "2026-03-17"
 ],
 "IncreaseDecreaseInAccountsPayable": [
-"2026-08-02",
+"2026-11-01",
 "2026-02-02",
-0.0217,
+0.0098,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "IncreaseDecreaseInAccountsReceivable": [
-"2026-08-02",
+"2026-11-01",
 "2026-02-02",
--0.0204,
+0.0468,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "IncreaseDecreaseInAccruedIncomeTaxesPayable": [
-"2026-08-02",
+"2026-11-01",
 "2026-02-02",
-0.0228,
+0.061,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "IncreaseDecreaseInAccruedLiabilities": [
-"2026-08-02",
+"2026-11-01",
 "2026-02-02",
--0.0724,
+0.0593,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "IncreaseDecreaseInContractWithCustomerLiability": [
-"2026-08-02",
+"2026-11-01",
 "2026-02-02",
--0.0376,
+-0.0463,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "IncreaseDecreaseInDeferredIncomeTaxes": [
-"2026-02-01",
-"2025-02-03",
-0.0534,
-"10-K",
-"2026-03-17"
+"2026-11-01",
+"2026-02-02",
+-0.0453,
+"10-Q",
+"2026-12-08"
 ],
 "IncreaseDecreaseInDeferredRevenue": [
 "2025-02-02",
@@ -46822,46 +46822,46 @@
 "2025-03-27"
 ],
 "IncreaseDecreaseInEmployeeRelatedLiabilities": [
-"2026-08-02",
+"2026-11-01",
 "2026-02-02",
--0.0635,
+-0.0204,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "IncreaseDecreaseInInventories": [
-"2026-08-02",
+"2026-11-01",
 "2026-02-02",
-0.0143,
+0.2901,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "IncreaseDecreaseInOtherNoncurrentAssets": [
-"2026-08-02",
+"2026-11-01",
 "2026-02-02",
-0.0406,
+0.0434,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "IncreaseDecreaseInOtherOperatingLiabilities": [
-"2026-08-02",
+"2026-11-01",
 "2026-02-02",
--0.0003,
+-0.0075,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "IncreaseDecreaseInPrepaidDeferredExpenseAndOtherAssets": [
-"2026-08-02",
+"2026-11-01",
 "2026-02-02",
--0.0163,
+-0.0152,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "IncreaseDecreaseInPrepaidTaxes": [
-"2026-08-02",
+"2026-11-01",
 "2026-02-02",
-0.1322,
+0.1787,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "InterestPaidNet": [
 "2026-02-01",
@@ -46871,25 +46871,25 @@
 "2026-03-17"
 ],
 "InventoryFinishedGoods": [
-"2026-08-02",
+"2026-11-01",
 "",
-1.811,
+2.1036,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "InventoryNet": [
-"2026-08-02",
+"2026-11-01",
 "",
-1.7114,
+1.9941,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "InventoryValuationReserves": [
-"2026-08-02",
+"2026-11-01",
 "",
-0.0995,
+0.1095,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "InventoryWriteDown": [
 "2026-02-01",
@@ -46976,32 +46976,32 @@
 "2026-03-17"
 ],
 "LettersOfCreditOutstandingAmount": [
-"2026-08-02",
+"2026-11-01",
 "",
-0.0063,
+0.0067,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "Liabilities": [
-"2026-08-02",
+"2026-11-01",
 "",
-3.6934,
+3.9694,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "LiabilitiesAndStockholdersEquity": [
-"2026-08-02",
+"2026-11-01",
 "",
-8.4846,
+8.6849,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "LiabilitiesCurrent": [
-"2026-08-02",
+"2026-11-01",
 "",
-1.8017,
+1.9707,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "LineOfCredit": [
 "2026-02-01",
@@ -47018,32 +47018,32 @@
 "2024-12-05"
 ],
 "NetCashProvidedByUsedInFinancingActivities": [
-"2026-08-02",
+"2026-11-01",
 "2026-02-02",
--0.7122,
+-0.9879,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "NetCashProvidedByUsedInInvestingActivities": [
-"2026-08-02",
+"2026-11-01",
 "2026-02-02",
--0.2818,
+-0.4222,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "NetCashProvidedByUsedInOperatingActivities": [
-"2026-08-02",
+"2026-11-01",
 "2026-02-02",
-0.5893,
+0.7755,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "NetIncomeLoss": [
-"2026-08-02",
+"2026-11-01",
 "2026-02-02",
-0.5243,
+0.7157,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "NoncurrentAssets": [
 "2026-02-01",
@@ -47053,11 +47053,11 @@
 "2026-03-17"
 ],
 "OperatingIncomeLoss": [
-"2026-08-02",
+"2026-11-01",
 "2026-02-02",
-0.7306,
+0.9968,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "OperatingLeaseCost": [
 "2026-02-01",
@@ -47074,39 +47074,39 @@
 "2026-03-17"
 ],
 "OperatingLeaseLiabilityCurrent": [
-"2026-08-02",
+"2026-11-01",
 "",
-0.3666,
+0.3453,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "OperatingLeaseLiabilityNoncurrent": [
-"2026-08-02",
+"2026-11-01",
 "",
-1.7745,
+1.8322,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "OperatingLeaseRightOfUseAsset": [
-"2026-08-02",
+"2026-11-01",
 "",
-1.9471,
+1.9792,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "OtherAccruedLiabilitiesCurrent": [
-"2026-08-02",
+"2026-11-01",
 "",
-0.0339,
+0.0338,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "OtherAssetsCurrent": [
-"2026-08-02",
+"2026-11-01",
 "",
-0.0228,
+0.0365,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "OtherAssetsMiscellaneousNoncurrent": [
 "2026-02-01",
@@ -47116,102 +47116,102 @@
 "2026-03-17"
 ],
 "OtherAssetsNoncurrent": [
-"2026-08-02",
+"2026-11-01",
 "",
-0.3326,
+0.3335,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "OtherBorrowings": [
-"2026-08-02",
+"2026-11-01",
 "",
 0.0,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "OtherComprehensiveIncomeForeignCurrencyTransactionAndTranslationAdjustmentNetOfTaxPortionAttributableToParent": [
-"2026-08-02",
+"2026-11-01",
 "2026-02-02",
--0.0643,
+-0.0691,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "OtherComprehensiveIncomeLossCashFlowHedgeGainLossAfterReclassificationAndTax": [
-"2026-08-02",
+"2026-11-01",
 "2026-02-02",
-0.0266,
+0.0245,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "OtherComprehensiveIncomeLossNetOfTax": [
-"2026-08-02",
+"2026-11-01",
 "2026-02-02",
--0.0377,
+-0.0446,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "OtherComprehensiveIncomeLossNetOfTaxPortionAttributableToParent": [
-"2026-08-02",
+"2026-11-01",
 "2026-02-02",
--0.0377,
+-0.0446,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "OtherLiabilitiesCurrent": [
-"2026-08-02",
+"2026-11-01",
 "",
-0.0359,
+0.033,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "OtherLiabilitiesNoncurrent": [
-"2026-08-02",
+"2026-11-01",
 "",
-0.0603,
+0.0693,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "OtherNonoperatingIncomeExpense": [
-"2026-08-02",
+"2026-11-01",
 "2026-02-02",
-0.0228,
+0.0317,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "OtherPrepaidExpenseCurrent": [
-"2026-08-02",
+"2026-11-01",
 "",
-0.1642,
+0.1492,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "PaymentsForProceedsFromHedgeInvestingActivities": [
-"2026-08-02",
+"2026-11-01",
 "2026-02-02",
-0.0028,
+-0.0095,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "PaymentsForProceedsFromOtherInvestingActivities": [
-"2026-08-02",
+"2026-11-01",
 "2026-02-02",
 0.0019,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "PaymentsForRepurchaseOfCommonStock": [
-"2026-08-02",
+"2026-11-01",
 "2026-02-02",
-0.6951,
+0.9779,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "PaymentsRelatedToTaxWithholdingForShareBasedCompensation": [
-"2026-08-02",
+"2026-11-01",
 "2026-02-02",
-0.0124,
+0.0127,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "PaymentsToAcquireBusinessesNetOfCashAcquired": [
 "2026-02-01",
@@ -47221,25 +47221,25 @@
 "2026-03-17"
 ],
 "PaymentsToAcquirePropertyPlantAndEquipment": [
-"2026-08-02",
+"2026-11-01",
 "2026-02-02",
-0.2771,
+0.4297,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "PreferredStockValue": [
-"2026-08-02",
+"2026-11-01",
 "",
 0.0,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "PrepaidExpenseAndOtherAssetsCurrent": [
-"2026-08-02",
+"2026-11-01",
 "",
-0.1933,
+0.1946,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "PrepaidExpenseCurrent": [
 "2026-02-01",
@@ -47249,46 +47249,46 @@
 "2026-03-17"
 ],
 "PrepaidTaxes": [
-"2026-08-02",
+"2026-11-01",
 "",
-0.4799,
+0.5268,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "ProceedsFromIssuanceOfSharesUnderIncentiveAndShareBasedCompensationPlansIncludingStockOptions": [
-"2026-08-02",
+"2026-11-01",
 "2026-02-02",
 0.0,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "ProceedsFromPaymentsForOtherFinancingActivities": [
-"2026-08-02",
+"2026-11-01",
 "2026-02-02",
--0.0048,
+0.0028,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "PropertyPlantAndEquipmentGross": [
-"2026-08-02",
+"2026-11-01",
 "",
-4.0689,
+4.1606,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "PropertyPlantAndEquipmentNet": [
-"2026-08-02",
+"2026-11-01",
 "",
-2.0464,
+2.0588,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "ReceivablesNetCurrent": [
-"2026-08-02",
+"2026-11-01",
 "",
-0.1712,
+0.239,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "RestructuringCostsAndAssetImpairmentCharges": [
 "2026-02-01",
@@ -47298,18 +47298,18 @@
 "2026-03-17"
 ],
 "RetainedEarningsAccumulatedDeficit": [
-"2026-08-02",
+"2026-11-01",
 "",
-4.364,
+4.279,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "RevenueFromContractWithCustomerExcludingAssessedTax": [
-"2026-08-02",
+"2026-11-01",
 "2026-02-02",
-4.8872,
+7.2306,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "RightOfUseAssetObtainedInExchangeForOperatingLeaseLiability": [
 "2026-02-01",
@@ -47326,11 +47326,11 @@
 "2026-03-17"
 ],
 "SecurityDeposit": [
-"2026-08-02",
+"2026-11-01",
 "",
-0.0632,
+0.0644,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "SellingExpense": [
 "2026-02-01",
@@ -47340,18 +47340,18 @@
 "2026-03-17"
 ],
 "SellingGeneralAndAdministrativeExpense": [
-"2026-08-02",
+"2026-11-01",
 "2026-02-02",
-2.0663,
+3.1365,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "ShareBasedCompensation": [
-"2026-08-02",
+"2026-11-01",
 "2026-02-02",
-0.0503,
+0.0733,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "ShareBasedCompensationArrangementByShareBasedPaymentAwardOptionsExercisesInPeriodTotalIntrinsicValue": [
 "2026-02-01",
@@ -47375,11 +47375,11 @@
 "2026-03-17"
 ],
 "ShortTermBorrowings": [
-"2026-08-02",
+"2026-11-01",
 "",
 0.0,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "ShortTermLeaseCost": [
 "2026-02-01",
@@ -47389,32 +47389,32 @@
 "2026-03-17"
 ],
 "StockIssuedDuringPeriodValueShareBasedCompensation": [
-"2026-08-02",
+"2026-11-01",
 "2026-02-02",
 0.0,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "StockRepurchaseProgramRemainingAuthorizedRepurchaseAmount1": [
-"2026-08-02",
+"2026-11-01",
 "",
-0.7125,
+0.4325,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "StockRepurchasedAndRetiredDuringPeriodValue": [
-"2026-08-02",
+"2026-11-01",
 "2026-02-02",
-0.6951,
+0.9779,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "StockholdersEquity": [
-"2026-08-02",
+"2026-11-01",
 "",
-4.7912,
+4.7155,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "SubleaseIncome": [
 "2026-02-01",
@@ -47424,11 +47424,11 @@
 "2026-03-17"
 ],
 "SupplierFinanceProgramObligationCurrent": [
-"2026-08-02",
+"2026-11-01",
 "",
-0.0396,
+0.0418,
 "10-Q",
-"2026-09-03"
+"2026-12-08"
 ],
 "SupplierFinanceProgramObligationDecreaseSettlement": [
 "2026-02-01",
